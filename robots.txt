@@ -1,0 +1,5 @@
+# The Reader's Atlas: every page is open to search engines
+User-agent: *
+Allow: /
+
+Sitemap: https://readersatlas.com/sitemap.xml
